@@ -1,7 +1,0 @@
-*.p12
-*.keystore
-*.jks
-*.idsig
-*.pyc
-__pycache__/
-.env
