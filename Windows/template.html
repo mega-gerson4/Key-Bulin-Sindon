@@ -1,0 +1,13 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>KBS {{APP}}</title><style>{{CSS}}</style></head>
+<body class="{{APP}}">
+<div id="splash"><img alt="" src="data:image/png;base64,{{LOGO}}"><b>KBS {{APP}}</b><div class="pulse"></div></div>
+<div id="frame"></div><div role="status" id="notice" hidden></div><dialog></dialog>
+<input type="file" id="pick" accept=".key" hidden>
+<script>
+'use strict';
+const app='{{APP}}',logo='data:image/png;base64,{{LOGO}}',samples={{SAMPLES}};
+{{JS}}
+</script></body></html>
