@@ -1,0 +1,7 @@
+out/
+.venv/
+__pycache__/
+*.p12
+*.jks
+*.keystore
+.env
